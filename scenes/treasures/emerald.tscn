@@ -1,0 +1,66 @@
+[gd_scene load_steps=12 format=3 uid="uid://8gpuxqslp2g3"]
+
+[ext_resource type="Texture2D" uid="uid://cledbr7nsl316" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Green Diamond/01.png" id="1_sfnao"]
+[ext_resource type="Texture2D" uid="uid://dis8dnvc4j48o" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Green Diamond/02.png" id="2_nxupk"]
+[ext_resource type="Texture2D" uid="uid://bnyk2kxdoi0ph" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Green Diamond/03.png" id="3_nqdau"]
+[ext_resource type="Texture2D" uid="uid://dei4o4nt61yyx" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Green Diamond/04.png" id="4_rir1k"]
+[ext_resource type="Texture2D" uid="uid://dvkg50mv2h0w2" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Diamond Effect/01.png" id="5_74qdr"]
+[ext_resource type="Texture2D" uid="uid://cybvowx75mkuk" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Diamond Effect/empty.png" id="5_omq3c"]
+[ext_resource type="Texture2D" uid="uid://dy6auttvqrura" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Diamond Effect/02.png" id="6_06hjx"]
+[ext_resource type="Texture2D" uid="uid://b3ynlvpaxdvyd" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Diamond Effect/03.png" id="7_45k34"]
+[ext_resource type="Texture2D" uid="uid://dl8p88gofmv8b" path="res://assets/Treasure Hunters/Pirate Treasure/Sprites/Diamond Effect/04.png" id="8_ucjn3"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_80u28"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_74qdr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_06hjx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_45k34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ucjn3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_omq3c")
+}],
+"loop": false,
+"name": &"disappear",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_sfnao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_nxupk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_nqdau")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_rir1k")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgtba"]
+size = Vector2(4, 52)
+
+[node name="Emerald" type="Area2D"]
+scale = Vector2(8, 8)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_80u28")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(2, 16)
+shape = SubResource("RectangleShape2D_tgtba")

@@ -1,0 +1,220 @@
+[gd_scene load_steps=19 format=4 uid="uid://brqnf6rm7pxmg"]
+
+[ext_resource type="Texture2D" uid="uid://c7b01omrxj2ej" path="res://assets/Treasure Hunters/Pirate Ship/Sprites/Tilesets/Platforms (32x32).png" id="1_1s6m1"]
+[ext_resource type="Texture2D" uid="uid://cpat6g13anyok" path="res://assets/Treasure Hunters/Pirate Ship/Sprites/Tilesets/Terrain and Back Wall (32x32).png" id="2_hhfsm"]
+[ext_resource type="Texture2D" uid="uid://66u70g36dj58" path="res://assets/Treasure Hunters/Palm Tree Island/Sprites/Background/Additional Sky.png" id="3_hkwue"]
+[ext_resource type="Texture2D" uid="uid://c0mok78e10cmr" path="res://assets/Treasure Hunters/Pirate Ship/Sprites/Decorations/Candle/Candle/01.png" id="4_gayg5"]
+[ext_resource type="Texture2D" uid="uid://dr1oa0np2ye44" path="res://assets/Treasure Hunters/Pirate Ship/Sprites/Decorations/Candle/Candle/02.png" id="5_lkegx"]
+[ext_resource type="Texture2D" uid="uid://dmo8v8yxwky70" path="res://assets/Treasure Hunters/Pirate Ship/Sprites/Decorations/Candle/Candle/03.png" id="6_nmj2x"]
+[ext_resource type="Texture2D" uid="uid://y5j1g54inw6a" path="res://assets/Treasure Hunters/Pirate Ship/Sprites/Decorations/Candle/Candle/04.png" id="7_swk2u"]
+[ext_resource type="Texture2D" uid="uid://bqywgmmddddw4" path="res://assets/Treasure Hunters/Pirate Ship/Sprites/Decorations/Candle/Candle/05.png" id="8_x8liy"]
+[ext_resource type="Texture2D" uid="uid://df3r4bgcfyyrj" path="res://assets/Treasure Hunters/Pirate Ship/Sprites/Decorations/Candle/Candle/06.png" id="9_xa36t"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wja34"]
+texture = ExtResource("1_1s6m1")
+margins = Vector2i(0, 1)
+texture_region_size = Vector2i(32, 32)
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, -9, -16, -9)
+3:2/0 = 0
+4:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2mc87"]
+texture = ExtResource("2_hhfsm")
+texture_region_size = Vector2i(32, 32)
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+5:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+16:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+5:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+16:2/0 = 0
+17:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+5:3/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+16:4/0 = 0
+17:4/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+5:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+16:5/0 = 0
+17:5/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+5:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+13:7/0 = 0
+14:7/0 = 0
+16:7/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+5:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+16:8/0 = 0
+17:8/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+5:9/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+16:10/0 = 0
+17:10/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+5:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+13:11/0 = 0
+14:11/0 = 0
+16:11/0 = 0
+17:11/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_o023x"]
+texture = ExtResource("3_hkwue")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_peevl"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_wja34")
+sources/1 = SubResource("TileSetAtlasSource_2mc87")
+sources/2 = SubResource("TileSetAtlasSource_o023x")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wd4te"]
+texture = ExtResource("3_hkwue")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_140v1"]
+texture = ExtResource("1_1s6m1")
+margins = Vector2i(0, 1)
+texture_region_size = Vector2i(32, 32)
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_oy0hm"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_wd4te")
+sources/1 = SubResource("TileSetAtlasSource_140v1")
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_2t0va"]
+distance = 2.5
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dmvxb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_gayg5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_lkegx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_nmj2x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_swk2u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_x8liy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_xa36t")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="BgAndFloor" type="Node2D"]
+scale = Vector2(8, 8)
+
+[node name="Background" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAAAAAEAAQACAAgAAAAAAAQAAgAAAAAAAAAAAAUAAgAAAAAAAAAAAAYAAgAAAAAAAAAAAAcAAgAAAAAAAAABAAEAAQACAAgAAAABAAQAAgAAAAAAAAABAAUAAgAAAAAAAAABAAYAAgAAAAAAAAABAAcAAgAAAAAAAAACAAEAAQACAAgAAAACAAQAAgAAAAAAAAACAAUAAgAAAAAAAAACAAYAAgAAAAAAAAACAAcAAgAAAAAAAAADAAEAAQACAAgAAAADAAQAAgAAAAAAAAADAAUAAgAAAAAAAAADAAYAAgAAAAAAAAADAAcAAgAAAAAAAAAEAAEAAQACAAgAAAAEAAQAAgAAAAAAAAAEAAUAAgAAAAAAAAAEAAYAAgAAAAAAAAAEAAcAAgAAAAAAAAAFAAEAAQACAAgAAAAFAAQAAgAAAAAAAAAFAAUAAgAAAAAAAAAFAAYAAgAAAAAAAAAFAAcAAgAAAAAAAAAGAAEAAQACAAgAAAAGAAQAAgAAAAAAAAAGAAUAAgAAAAAAAAAGAAYAAgAAAAAAAAAGAAcAAgAAAAAAAAAHAAEAAQACAAgAAAAHAAQAAgAAAAAAAAAHAAUAAgAAAAAAAAAHAAYAAgAAAAAAAAAHAAcAAgAAAAAAAAAIAAEAAQACAAgAAAAIAAQAAgAAAAAAAAAIAAUAAgAAAAAAAAAIAAYAAgAAAAAAAAAIAAcAAgAAAAAAAAAJAAEAAQACAAgAAAAJAAQAAgAAAAAAAAAJAAUAAgAAAAAAAAAJAAYAAgAAAAAAAAAJAAcAAgAAAAAAAAAKAAEAAQACAAgAAAAKAAQAAgAAAAAAAAAKAAUAAgAAAAAAAAAKAAYAAgAAAAAAAAAKAAcAAgAAAAAAAAALAAEAAQACAAgAAAALAAQAAgAAAAAAAAALAAUAAgAAAAAAAAALAAYAAgAAAAAAAAALAAcAAgAAAAAAAAAMAAEAAQACAAgAAAAMAAQAAgAAAAAAAAAMAAUAAgAAAAAAAAAMAAYAAgAAAAAAAAAMAAcAAgAAAAAAAAANAAEAAQACAAgAAAANAAQAAgAAAAAAAAANAAUAAgAAAAAAAAANAAYAAgAAAAAAAAANAAcAAgAAAAAAAAAOAAEAAQACAAgAAAAOAAQAAgAAAAAAAAAOAAUAAgAAAAAAAAAOAAYAAgAAAAAAAAAOAAcAAgAAAAAAAAAPAAEAAQACAAgAAAAPAAQAAgAAAAAAAAAPAAUAAgAAAAAAAAAPAAYAAgAAAAAAAAAPAAcAAgAAAAAAAAAQAAEAAQACAAgAAAAQAAQAAgAAAAAAAAAQAAUAAgAAAAAAAAAQAAYAAgAAAAAAAAAQAAcAAgAAAAAAAAARAAEAAQACAAgAAAARAAIAAQACAAkAAAARAAMAAgAAAAAAAAARAAQAAgAAAAAAAAARAAUAAgAAAAAAAAARAAYAAgAAAAAAAAARAAcAAgAAAAAAAAAAAAAAAQACAAcAAAABAAAAAQACAAcAAAACAAAAAQACAAcAAAADAAAAAQACAAcAAAAEAAAAAQACAAcAAAAFAAAAAQACAAcAAAAGAAAAAQACAAcAAAAHAAAAAQACAAcAAAAIAAAAAQACAAcAAAAJAAAAAQACAAcAAAAKAAAAAQACAAcAAAALAAAAAQACAAcAAAAMAAAAAQACAAcAAAANAAAAAQACAAcAAAAOAAAAAQACAAcAAAAPAAAAAQACAAcAAAAQAAAAAQACAAcAAAARAAAAAQACAAcAAAAAAAIAAQACAAkAAAAAAAMAAgAAAAAAAAABAAIAAQACAAkAAAABAAMAAgAAAAAAAAACAAIAAQACAAkAAAACAAMAAgAAAAAAAAADAAIAAQACAAkAAAADAAMAAgAAAAAAAAAEAAIAAQACAAkAAAAEAAMAAgAAAAAAAAAFAAIAAQACAAkAAAAFAAMAAgAAAAAAAAAGAAIAAQACAAkAAAAGAAMAAgAAAAAAAAAHAAIAAQACAAkAAAAHAAMAAgAAAAAAAAAIAAIAAQACAAkAAAAIAAMAAgAAAAAAAAAJAAIAAQACAAkAAAAJAAMAAgAAAAAAAAAKAAIAAQACAAkAAAAKAAMAAgAAAAAAAAALAAIAAQACAAkAAAALAAMAAgAAAAAAAAAMAAIAAQACAAkAAAAMAAMAAgAAAAAAAAANAAIAAQACAAkAAAANAAMAAgAAAAAAAAAOAAIAAQACAAkAAAAOAAMAAgAAAAAAAAAPAAIAAQACAAkAAAAPAAMAAgAAAAAAAAAQAAIAAQACAAkAAAAQAAMAAgAAAAAAAAA=")
+tile_set = SubResource("TileSet_peevl")
+
+[node name="Platform" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAAAAAMAAQACAAIAAAABAAMAAQACAAIAAAACAAMAAQACAAIAAAADAAMAAQACAAIAAAAEAAMAAQACAAIAAAAFAAMAAQACAAIAAAAGAAMAAQACAAIAAAAHAAMAAQACAAIAAAAIAAMAAQACAAIAAAAJAAMAAQACAAIAAAAKAAMAAQACAAIAAAALAAMAAQACAAIAAAAMAAMAAQACAAIAAAANAAMAAQACAAIAAAAOAAMAAQACAAIAAAAPAAMAAQACAAIAAAAQAAMAAQACAAIAAAARAAMAAQACAAIAAAA=")
+tile_set = SubResource("TileSet_oy0hm")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2(288, 160)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-142.125, -58.625)
+shape = SubResource("WorldBoundaryShape2D_2t0va")
+
+[node name="Node2D" type="Node2D" parent="."]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Node2D"]
+position = Vector2(72, 64)
+sprite_frames = SubResource("SpriteFrames_dmvxb")
+autoplay = "default"
+frame_progress = 0.782609
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="Node2D"]
+position = Vector2(360, 64)
+sprite_frames = SubResource("SpriteFrames_dmvxb")
+autoplay = "default"
+frame_progress = 0.63576

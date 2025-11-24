@@ -1,0 +1,84 @@
+[gd_scene load_steps=16 format=3 uid="uid://dpy12k0ygui3"]
+
+[ext_resource type="Script" path="res://scripts/character.gd" id="1_224a6"]
+[ext_resource type="Texture2D" uid="uid://crrwxohmun7ko" path="res://assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/02-Run/Run 01.png" id="2_8lpav"]
+[ext_resource type="Texture2D" uid="uid://8qwk6fjdx24m" path="res://assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/02-Run/Run 02.png" id="3_c3cje"]
+[ext_resource type="Texture2D" uid="uid://drwmjrrpgn44t" path="res://assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/02-Run/Run 03.png" id="4_i20dk"]
+[ext_resource type="Texture2D" uid="uid://x2ycsoovu5n5" path="res://assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/02-Run/Run 04.png" id="5_w5ovw"]
+[ext_resource type="Texture2D" uid="uid://k6gcs8x3ay0d" path="res://assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/02-Run/Run 05.png" id="6_8gm4d"]
+[ext_resource type="Texture2D" uid="uid://xx5ws18nt0aj" path="res://assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/02-Run/Run 06.png" id="7_rvnts"]
+[ext_resource type="Texture2D" uid="uid://053tgocwo0yi" path="res://assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/01-Idle/Idle 01.png" id="8_721p4"]
+[ext_resource type="Texture2D" uid="uid://bhtfnnbslrill" path="res://assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/01-Idle/Idle 02.png" id="9_u85ol"]
+[ext_resource type="Texture2D" uid="uid://dbo131ck2bxg7" path="res://assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/01-Idle/Idle 03.png" id="10_b3q5r"]
+[ext_resource type="Texture2D" uid="uid://cb4bbsem5k4is" path="res://assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/01-Idle/Idle 04.png" id="11_3m8q4"]
+[ext_resource type="Texture2D" uid="uid://bths1dccxipx1" path="res://assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/01-Idle/Idle 05.png" id="12_aofor"]
+[ext_resource type="Texture2D" uid="uid://bv7hiejh051ri" path="res://assets/Treasure Hunters/Captain Clown Nose/Sprites/Captain Clown Nose/Captain Clown Nose without Sword/04-Fall/Fall 01.png" id="13_hc7g1"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g03dd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_8lpav")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_c3cje")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_i20dk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_w5ovw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_8gm4d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_rvnts")
+}],
+"loop": true,
+"name": &"running",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_721p4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_u85ol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_b3q5r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_3m8q4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_aofor")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_hc7g1")
+}],
+"loop": true,
+"name": &"stealing",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_27yrh"]
+size = Vector2(12.125, 28)
+
+[node name="Character" type="CharacterBody2D"]
+z_index = 5
+scale = Vector2(8, 8)
+collision_layer = 3
+script = ExtResource("1_224a6")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -12)
+sprite_frames = SubResource("SpriteFrames_g03dd")
+animation = &"stealing"
+autoplay = "running"
+frame_progress = 0.306598
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-2.0625, -14.125)
+shape = SubResource("RectangleShape2D_27yrh")
